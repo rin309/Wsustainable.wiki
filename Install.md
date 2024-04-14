@@ -15,6 +15,10 @@ Install-Module : パラメーター名 'AllowPrerelease' に一致するパラ�
     + FullyQualifiedErrorId : NamedParameterNotFound,Install-Module
 ```
 
+# 想定している動作環境 (テストをした環境ではありません。自己責任にて利用してください。)
+- Windows Server 2019
+- Windows Server 2022
+- Windows Server 2025
 
 
 # インターネット接続あり (推奨)
