@@ -21,7 +21,7 @@
 - SQLデータベース: 物理搭載メモリーが少ない場合は調整が必要です。
 <img width="701" alt="サーバーの構成 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/aa796219-b112-42b2-b11a-a0572c2f16cd">
 
-6. クライアントの状況を掌握できている場合にのみ調整してから `次へ` をクリックします
+7. クライアントの状況を掌握できている場合にのみ調整してから `次へ` をクリックします。
 <img width="701" alt="使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/5051f1e3-3b8a-49d9-acf9-f9f768bfbfd4">
 
 `システムの種類` を有効にをすると、Windows 11, Microsoft Edge, 悪意のあるソフトウェアの削除ツール, Defender Antivirus, Office からシステムの種類 (アーキテクチャ) を選択できます。
@@ -44,9 +44,13 @@ Widnows 11, Version 23H2 ARM64ビット版、Widnows 11, Version 22H2のすべ�
 ## 例 (Windows クライアントが64ビット版のみを利用しており、この WSUS サーバーを参照する)
 <img width="701" alt="悪意のあるソフトウェアの削除ツール, Defender Antivirus, Office -- 使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/a7efc7a9-add3-4b9e-95b6-1d4075bb760a">
 
-8. `完了` をクリックします (WSUSの同期スケジュール完了後に動作するようにしてください)
+8. スクリプト動作後、WSUSのクリーンアップウィザードを実行します。`次へ` をクリックします。
+<img width="701" alt="拒否する条件 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/e7e6bfc6-ec0a-4ca4-b5dd-8fd02f9c3a41">
+
+
+9. WSUSの同期スケジュール完了後に動作するよう調整してから `完了` をクリックします
 <img width="701" alt="実行オプション - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/da9e732d-ebc0-41dd-9913-b49b527d22dc">
-<img width="279" alt="同期スケジュール - Windows Server Update Services" src="https://github.com/rin309/Wsustainable/assets/760251/f8bd0949-b5ea-43ba-acc7-c940ec6d2f2f">
+<img alt="同期スケジュール - Windows Server Update Services" src="https://github.com/rin309/Wsustainable/assets/760251/f8bd0949-b5ea-43ba-acc7-c940ec6d2f2f">
 
 
 - *1 以前のバージョンでは、Microsoft Report Viewer Runtime 2012 と Microsoft System CLR Types for SQL Server 2012 のインストールを促していましたが、Windows Server 2022 と Windows Server 2019 では必要なくなったため項目から削除しました。詳しくは公式ブログを参照してください。 https://jpmem.github.io/blog/wsus/2024-03-08_01/
