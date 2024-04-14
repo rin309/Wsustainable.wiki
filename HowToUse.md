@@ -37,22 +37,20 @@ Widnows 11, Version 23H2 ARM64ビット版、Widnows 11, Version 22H2のすべ�
 - 言語の `編集` をクリックすると、配布する機能更新プログラムの言語を選択できます。(選択した項目が画面上に反映されないことがあるようですが、内部では保持てきているようですので無視してください)
 <img width="288" alt="使用する言語を選択してください - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/c493451c-020d-4af7-a753-75d5a6094f44">
 
-## 例 (Windows クライアントが64ビット版のみを利用しており、この WSUS サーバーを参照する)
-別途グループポリシー等により、使用するチャネルの選択が必要です。 *3
+### Micrososft Edge (別途グループポリシー等により、使用するチャネルの選択が必要です。 *3)
 <img width="701" alt="Microsoft Edge -- 使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/9a1a8717-9055-4650-9f87-f07e962edd89">
 
-## 例 (Windows クライアントが64ビット版のみを利用しており、この WSUS サーバーを参照する)
+### 悪意のあるソフトウェアの削除ツール, Defender Antivirus, Office
 <img width="701" alt="悪意のあるソフトウェアの削除ツール, Defender Antivirus, Office -- 使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/a7efc7a9-add3-4b9e-95b6-1d4075bb760a">
 
 8. スクリプト動作後、WSUSのクリーンアップウィザードを実行します。`次へ` をクリックします。
 <img width="701" alt="拒否する条件 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/e7e6bfc6-ec0a-4ca4-b5dd-8fd02f9c3a41">
 
-
 9. WSUSの同期スケジュール完了後に動作するよう調整してから `完了` をクリックします
 <img width="701" alt="実行オプション - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/da9e732d-ebc0-41dd-9913-b49b527d22dc">
 <img alt="同期スケジュール - Windows Server Update Services" src="https://github.com/rin309/Wsustainable/assets/760251/f8bd0949-b5ea-43ba-acc7-c940ec6d2f2f">
 
-
-- *1 以前のバージョンでは、Microsoft Report Viewer Runtime 2012 と Microsoft System CLR Types for SQL Server 2012 のインストールを促していましたが、Windows Server 2022 と Windows Server 2019 では必要なくなったため項目から削除しました。詳しくは公式ブログを参照してください。 https://jpmem.github.io/blog/wsus/2024-03-08_01/
+# 備考
+- *1 以前のWSUSのバージョンでは Microsoft Report Viewer Runtime 2012 と Microsoft System CLR Types for SQL Server 2012 のインストールを促していましたが、Windows Server 2022 と Windows Server 2019 では必要なくなったため、このスクリプトからも削除しました。詳しくは公式ブログを参照してください。 https://jpmem.github.io/blog/wsus/2024-03-08_01/
 - *2 詳しくは公式ブログを参照してください。 https://jpmem.github.io/blog/mecm/20220702_01/
 - *3 詳しくは公式ブログを参照してください。 https://jpdsi.github.io/blog/internet-explorer-microsoft-edge/how-and-why-to-update-edge/
