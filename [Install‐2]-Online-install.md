@@ -31,30 +31,3 @@ Install-WindowsFeature FS-Resource-Manager -IncludeManagementTools
 #↑現在プレリリース版のみ公開しているため、AllowPrerelease スイッチを有効にしている
 #Install-Module -Name Wsustainable | Out-Null
 ```
-
-# インターネット接続なし (非推奨)
-インターネット接続があることが大前提の設計としていますが、技術的にはオフラインからもインストールできるようです。
-1. 下記いずれかの方法にて Microsoft.PackageManagement.NuGetProvider.dll (2.8.5.208) を入手し、インストール先のサーバーにて %ProgramFiles%\PackageManagement\ProviderAssemblies\nuget\2.8.5.208\ に配置
-- https://learn.microsoft.com/ja-jp/powershell/gallery/how-to/getting-support/bootstrapping-nuget?view=powershellget-3.x#manually-bootstrapping-the-nuget-provider-on-a-machine-that-is-not-connected-to-the-internet
-- https://stackoverflow.com/questions/58349992/how-do-i-install-the-nuget-provider-for-powershell-on-a-offline-machine
-2. 下記 URL から "Manual Download" の "Download the raw nupkg file" を押す
-- https://www.powershellgallery.com/packages/PowerShellGet/2.2.5
-- https://www.powershellgallery.com/packages/PackageManagement/1.4.8.1
-- https://www.powershellgallery.com/packages/SqlServer/
-- https://www.powershellgallery.com/packages/Wsustainable/
-3. 各ファイルについて、セキュリティ項目の "許可する" にチェックをいれて "OK" を押す
-4. インストール先のサーバーにて C:\LocalPkg フォルダーを作成し、各 nupkg ファイルを配置
-5. 下記 PowerShell コマンドを実行
-
-```
-Set-ExecutionPolicy Unrestricted -Scope Process -Force
-Register-PSRepository -Name LocalPackages -SourceLocation C:\LocalPkg  -InstallationPolicy Trusted
-Install-Module -Name PackageManagement -Force -Repository LocalPackages | Out-Null
-Install-Module -Name PowerShellGet -Force -Repository LocalPackages | Out-Null
-Install-Module -Name SqlServer -Repository LocalPackages | Out-Null
-Get-InstalledModule | Where-Object Name -eq Wsustainable | Uninstall-Module -Force | Out-Null
-Install-Module -Name Wsustainable -Repository LocalPackages | Out-Null
-
-Install-WindowsFeature FS-Resource-Manager -IncludeManagementTools
-# ↑ FS-Resource-Manager は Show-WsustainableSettings のウィザード途中でもインストールできますが、事前にインストールしておくとスムーズです
-```
