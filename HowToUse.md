@@ -1,5 +1,6 @@
 画面は開発中のものです。
-1. サーバーに Wsustainable を AllUser にインストールします。 https://github.com/rin309/Wsustainable/wiki/Install
+1. サーバーに Wsus をインストールし環境を構築します。  https://github.com/rin309/Wsustainable/wiki/%5BInstall%E2%80%901%5D-Before-installing
+1. サーバーに Wsustainable を AllUser にインストールします。 https://github.com/rin309/Wsustainable/wiki/%5BInstall%E2%80%902%5D-Online-install
 2. PowerShell を管理者として実行し、`Show-WsustainableSettingsView` コマンドを実行します。
 3. EULAに同意します。
 <img width="701" alt="EULA - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/f1f0718a-fcf2-4f80-a413-385c9ff4c2d4">
