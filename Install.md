@@ -36,6 +36,7 @@ If (@(Get-PackageSource | Where-Object Name -eq PSGallery).Count -eq 0){
 }
 Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
 Install-Module -Name SqlServer -Repository PSGallery -AllowClobber -Force | Out-Null
+Get-InstalledModule | Where-Object Name -eq Wsustainable | Uninstall-Module -Force | Out-Null
 Install-Module -Name Wsustainable -Repository PSGallery -AllowClobber -AllowPrerelease -Force | Out-Null
 
 Install-WindowsFeature FS-Resource-Manager -IncludeManagementTools
@@ -65,6 +66,7 @@ Register-PSRepository -Name LocalPackages -SourceLocation C:\LocalPkg  -Installa
 Install-Module -Name PackageManagement -Force -Repository LocalPackages | Out-Null
 Install-Module -Name PowerShellGet -Force -Repository LocalPackages | Out-Null
 Install-Module -Name SqlServer -Repository LocalPackages | Out-Null
+Get-InstalledModule | Where-Object Name -eq Wsustainable | Uninstall-Module -Force | Out-Null
 Install-Module -Name Wsustainable -Repository LocalPackages | Out-Null
 
 Install-WindowsFeature FS-Resource-Manager -IncludeManagementTools
