@@ -36,7 +36,7 @@ If (@(Get-PackageSource | Where-Object Name -eq PSGallery).Count -eq 0){
 }
 Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
 Install-Module -Name SqlServer -Repository PSGallery -AllowClobber -Force | Out-Null
-Install-Module -Name Wsustainable -Repository PSGallery -AllowClobber -AllowPrerelease | Out-Null
+Install-Module -Name Wsustainable -Repository PSGallery -AllowClobber -AllowPrerelease -Force | Out-Null
 
 Install-WindowsFeature FS-Resource-Manager -IncludeManagementTools
 # ↑ FS-Resource-Manager は Show-WsustainableSettings のウィザード途中でもインストールできますが、事前にインストールしておくとスムーズです
