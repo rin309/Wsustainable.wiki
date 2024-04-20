@@ -31,3 +31,6 @@ Install-WindowsFeature FS-Resource-Manager -IncludeManagementTools
 #↑現在プレリリース版のみ公開しているため、AllowPrerelease スイッチを有効にしている
 #Install-Module -Name Wsustainable | Out-Null
 ```
+
+# インストールの流れ
+https://github.com/rin309/Wsustainable/assets/760251/ef901ff0-bc24-4f23-8d7f-fa80151c80d9
