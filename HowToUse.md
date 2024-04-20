@@ -11,30 +11,35 @@
 6. `実行` をクリックし、`接続できました` と表示されたことを確認してから `次へ` をクリックします
 <img width="701" alt="サーバーの選択 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/a10c3e26-7010-4e13-93d1-9e92ce91a8bc"><img width="701" alt="サーバーの選択 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/727a09f4-107a-431a-9a1d-430871903371">
 
-(サーバーの状況に応じて、次のページで表示される画面が異なります。不足している機能については警告表示されます)
-<img width="701" alt="サーバーの選択 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/7dd0be29-53a1-4b45-8bdc-07c56f974503">
+> [!NOTE]
+> サーバーの状況に応じて、次のページで表示される画面が異なります。不足している機能については警告表示されます
+> <img width="701" alt="サーバーの選択 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/7dd0be29-53a1-4b45-8bdc-07c56f974503">
 
 7. クォーター・IIS WsusPool アプリケーション・SQL の設定値を上書きします。
-- クォーター: WSUS 専用サーバーであれば構成する必要はありません。同じドライブにほかにファイル共有などの役割がある場合は、WSUSのコンテンツが保存されるディレクトリにクォーターを構成できます。標準で入力される値は搭載ドライブの 1/10 と厳しめのため、同期する更新プログラムによりますが、`200～300GB` 程度はサイジングしたほうが良いかと思われます。
-- IIS WsusPool アプリケーション: `リサイクル\プライベートメモリ制限 (KB)` は物理搭載メモリーが `16GB` 程度の環境を想定した値になっています。16GB を下回る場合は `4,000,000` などの調整が必要です。
-- SQLデータベース: 物理搭載メモリーが少ない場合は調整が必要です。
+
+> [!TIP]
+> - クォーター: WSUS 専用サーバーであれば構成する必要はありません。同じドライブにほかにファイル共有などの役割がある場合は、WSUSのコンテンツが保存されるディレクトリにクォーターを構成できます。標準で入力される値は搭載ドライブの 1/10 と厳しめのため、同期する更新プログラムによりますが、`200～300GB` 程度はサイジングしたほうが良いかと思われます。
+> - IIS WsusPool アプリケーション: `リサイクル\プライベートメモリ制限 (KB)` は物理搭載メモリーが `16GB` 程度の環境を想定した値になっています。16GB を下回る場合は `4,000,000` などの調整が必要です。
+> - SQLデータベース: 物理搭載メモリーが少ない場合は調整が必要です。
 <img width="701" alt="サーバーの構成 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/aa796219-b112-42b2-b11a-a0572c2f16cd">
 
 8. クライアントの状況を掌握できている場合にのみ調整してから `次へ` をクリックします。
 <img width="701" alt="使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/5051f1e3-3b8a-49d9-acf9-f9f768bfbfd4">
 
-`システムの種類` を有効にをすると、Windows 11, Microsoft Edge, 悪意のあるソフトウェアの削除ツール, Defender Antivirus, Office からシステムの種類 (アーキテクチャ) を選択できます。
-
-<img width="701" alt="システムの種類 -- 使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/f8edbc59-d88a-4608-b874-d3e9e5a04e05">
+> [!NOTE]
+> `システムの種類` を有効にをすると、Windows 11, Microsoft Edge, 悪意のあるソフトウェアの削除ツール, Defender Antivirus, Office からシステムの種類 (アーキテクチャ) を選択できます。
+> 
+> <img width="701" alt="システムの種類 -- 使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/f8edbc59-d88a-4608-b874-d3e9e5a04e05">
 
 ## 例 (Windows 11, Version 23H2 64ビット版のみがこの WSUS サーバーを参照する)
 Widnows 11, Version 23H2 ARM64ビット版、Widnows 11, Version 22H2のすべて、Widnows 11, Version 21H2のすべてが不要な場合はこのような選択をします。
 <img width="701" alt="Windows 11 -- 使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/6edf3314-96fc-41f7-9fc9-78bf45ce87b5">
 
 ### 機能更新プログラム (この機能更新プログラムは Windows 10 -> Windows 11 へのアップグレードや、大幅な機能更新がある場合にのみ影響します。`イネーブルメント パッケージ` は影響しません。*2)
-- 自社内にてイメージングして展開している場合はボリュームライセンスにてマスターイメージを構築しているはずですが、そういったデバイスのみが存在する環境の場合は `OEM・DSP` のチェックを外し、`ボリュームライセンス` のみを選択してください。
-- 言語の `編集` をクリックすると、配布する機能更新プログラムの言語を選択できます。
-<img width="288" alt="使用する言語を選択してください - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/c493451c-020d-4af7-a753-75d5a6094f44">
+> [!TIP]
+> - 自社内にてイメージングして展開している場合はボリュームライセンスにてマスターイメージを構築しているはずですが、そういったデバイスのみが存在する環境の場合は `OEM・DSP` のチェックを外し、`ボリュームライセンス` のみを選択してください。
+> - 言語の `編集` をクリックすると、配布する機能更新プログラムの言語を選択できます。
+> <img width="288" alt="使用する言語を選択してください - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/c493451c-020d-4af7-a753-75d5a6094f44">
 
 ### Micrososft Edge (別途グループポリシー等により、使用するチャネルの選択が必要です。 *3)
 <img width="701" alt="Microsoft Edge -- 使用する製品 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/9a1a8717-9055-4650-9f87-f07e962edd89">
