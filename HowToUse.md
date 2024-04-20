@@ -53,3 +53,6 @@ Widnows 11, Version 23H2 ARM64ビット版、Widnows 11, Version 22H2のすべ�
 - *1 以前のWSUSのバージョンでは Microsoft Report Viewer Runtime 2012 と Microsoft System CLR Types for SQL Server 2012 のインストールを促していましたが、Windows Server 2022 と Windows Server 2019 では必要なくなったため、このスクリプトからも削除しました。詳しくは公式ブログを参照してください。 https://jpmem.github.io/blog/wsus/2024-03-08_01/
 - *2 詳しくは公式ブログを参照してください。 https://jpmem.github.io/blog/mecm/20220702_01/
 - *3 詳しくは公式ブログを参照してください。 https://jpdsi.github.io/blog/internet-explorer-microsoft-edge/how-and-why-to-update-edge/
+
+# 設定の流れ
+https://github.com/rin309/Wsustainable/assets/760251/1a9d57d9-91dc-4f05-9dfe-54107bd4ac60
