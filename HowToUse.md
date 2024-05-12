@@ -51,8 +51,14 @@ Widnows 11, Version 23H2 ARM64ビット版、Widnows 11, Version 22H2のすべ�
 <img width="701" alt="拒否する条件 - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/e7e6bfc6-ec0a-4ca4-b5dd-8fd02f9c3a41">
 
 10. WSUSの同期スケジュール完了後に動作するよう調整してから `完了` をクリックします
-<img width="701" alt="実行オプション - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/da9e732d-ebc0-41dd-9913-b49b527d22dc">
-<img alt="同期スケジュール - Windows Server Update Services" src="https://github.com/rin309/Wsustainable/assets/760251/f8bd0949-b5ea-43ba-acc7-c940ec6d2f2f">
+<img width="701" alt="実行オプション - Wsustainable (PREVIEW)" src="https://github.com/rin309/Wsustainable/assets/760251/21aceff9-78a8-4f1a-96de-1d86e5909b6c">
+
+> [!NOTE]
+> "更新プログラムを同期後に実行する" と表示されている場合は "更新プログラムの同期後に実行する" に読み替えてください。
+>
+> "更新プログラムの同期後に実行する" にチェックを入れますと、WSUS コンソールで設定されている同期を無効にして本スクリプトから更新プログラムを同期するよう構成します。
+> 本スクリプトに不具合があった場合には同期されない可能性があるため、定期的に更新プログラムが同期されているか確認されることをおすすめします。
+
 
 # 備考
 - *1 以前のWSUSのバージョンでは Microsoft Report Viewer Runtime 2012 と Microsoft System CLR Types for SQL Server 2012 のインストールを促していましたが、Windows Server 2022 と Windows Server 2019 では必要なくなったため、このスクリプトからも削除しました。詳しくは公式ブログを参照してください。 https://jpmem.github.io/blog/wsus/2024-03-08_01/
